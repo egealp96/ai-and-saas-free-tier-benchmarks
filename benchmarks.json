@@ -1,0 +1,44 @@
+{
+  "updated": "2026-12-23",
+  "sources": [
+    "https://aitoolsmatchup.com",
+    "https://toolsalternatives.com",
+    "https://ecomstorelaunch.com"
+  ],
+  "ai_guides": [
+    {
+      "topic": "NotebookLM Free Limits (50+ Sources)",
+      "url": "https://aitoolsmatchup.com/free-ai-tools/notebooklm-free-limits/"
+    },
+    {
+      "topic": "NotebookLM vs ChatGPT for Research",
+      "url": "https://aitoolsmatchup.com/comparisons/notebooklm-vs-chatgpt/"
+    },
+    {
+      "topic": "ChatGPT Plus vs API Credits Billing",
+      "url": "https://aitoolsmatchup.com/pricing-alternatives/chatgpt-plus-api-credits/"
+    },
+    {
+      "topic": "Verify ChatGPT Citations (4 Prompts)",
+      "url": "https://aitoolsmatchup.com/prompt-guides/verify-chatgpt-citations/"
+    },
+    {
+      "topic": "ChatGPT Project-Only Memory Setup",
+      "url": "https://aitoolsmatchup.com/ai-for-business/chatgpt-project-only-memory/"
+    }
+  ],
+  "saas_guides": [
+    {
+      "topic": "Trello Free vs Asana Personal",
+      "url": "https://toolsalternatives.com/comparisons/trello-vs-asana-free/"
+    },
+    {
+      "topic": "Best Free CRM for Teams of 1-3 (HubSpot vs Zoho)",
+      "url": "https://toolsalternatives.com/crm/best-free-crm-small-business/"
+    },
+    {
+      "topic": "Free Trello CRM Template",
+      "url": "https://toolsalternatives.com/crm/trello-crm-template/"
+    }
+  ]
+}
