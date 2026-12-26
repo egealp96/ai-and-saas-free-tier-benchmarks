@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-26",
   "sources": [
     "https://aitoolsmatchup.com",
     "https://toolsalternatives.com",
@@ -25,6 +25,26 @@
     {
       "topic": "ChatGPT Project-Only Memory Setup",
       "url": "https://aitoolsmatchup.com/ai-for-business/chatgpt-project-only-memory/"
+    },
+    {
+      "topic": "OpenAI vs Claude vs Gemini API pricing: caching and batch math",
+      "url": "https://aitoolsmatchup.com/pricing-alternatives/openai-claude-gemini-api-pricing-caching/"
+    },
+    {
+      "topic": "Cursor vs Windsurf vs Claude Code: pricing, limits and overages",
+      "url": "https://aitoolsmatchup.com/ai-coding/cursor-vs-windsurf-vs-claude-code-pricing/"
+    },
+    {
+      "topic": "Zapier vs Make vs n8n: pricing, limits and AI workflow math",
+      "url": "https://aitoolsmatchup.com/automation/zapier-vs-make-vs-n8n-ai-workflows/"
+    },
+    {
+      "topic": "AI video generator pricing and rights: Runway, Kling, Veo, Luma",
+      "url": "https://aitoolsmatchup.com/image-video-ai/ai-video-generator-pricing-commercial-rights/"
+    },
+    {
+      "topic": "ChatGPT vs Claude vs Gemini: context window and file limits",
+      "url": "https://aitoolsmatchup.com/prompt-guides/chatgpt-claude-gemini-context-upload-limits/"
     }
   ],
   "saas_guides": [
@@ -39,6 +59,40 @@
     {
       "topic": "Free Trello CRM Template",
       "url": "https://toolsalternatives.com/crm/trello-crm-template/"
+    },
+    {
+      "topic": "Slack free plan limits: 90-day history and free alternatives",
+      "url": "https://toolsalternatives.com/productivity/slack-free-plan-limits/"
+    },
+    {
+      "topic": "Figma seat pricing: Full, Dev, and Collab seats explained",
+      "url": "https://toolsalternatives.com/saas-pricing/figma-seat-pricing/"
+    },
+    {
+      "topic": "Jira Free vs Linear vs GitHub Projects for small teams",
+      "url": "https://toolsalternatives.com/project-management/jira-vs-linear-vs-github-projects/"
+    },
+    {
+      "topic": "Airtable free plan limits and open-source alternatives",
+      "url": "https://toolsalternatives.com/no-code/airtable-free-plan-limits/"
+    },
+    {
+      "topic": "Lemon Squeezy alternatives before March 31, 2027: fee math",
+      "url": "https://toolsalternatives.com/comparisons/lemon-squeezy-alternatives/"
     }
-  ]
+  ],
+  "llms_endpoints": {
+    "aitoolsmatchup": {
+      "llms_txt": "https://aitoolsmatchup.com/llms.txt",
+      "llms_full_txt": "https://aitoolsmatchup.com/llms-full.txt"
+    },
+    "toolsalternatives": {
+      "llms_txt": "https://toolsalternatives.com/llms.txt",
+      "llms_full_txt": "https://toolsalternatives.com/llms-full.txt"
+    },
+    "ecomstorelaunch": {
+      "llms_txt": "https://ecomstorelaunch.com/llms.txt",
+      "llms_full_txt": "https://ecomstorelaunch.com/llms-full.txt"
+    }
+  }
 }
